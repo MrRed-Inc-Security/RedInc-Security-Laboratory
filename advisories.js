@@ -35,18 +35,18 @@ window.ADVISORIES = [
   {
     project: "chartbrew/chartbrew",
     title: "Missing ownership check on DELETE /user/:id/pin/:pin_id (IDOR)",
-    publicTitle: "Missing ownership check on a user-scoped API route (IDOR)",
+    publicTitle: "Dashboard pins lacked user and team ownership checks",
     cwe: "CWE-639",
-    severity: "Medium",
+    severity: "Moderate",
     ecosystem: "npm",
-    status: "Reported - credit accepted, fix pending",
+    status: "Published - fixed in v6.0.0",
     reported: "2026-10-14",
-    published: false,
-    embargo: "class-only",
-    ghsa: "GHSA-wpgj-f2c6-j3xj",
+    published: true,
+    embargo: null,
+    ghsa: "GHSA-gf8x-5g8r-8292",
     cve: null,
-    credit: "JMak-Security",
+    credit: "JMak-Security, r20z19",
     summary:
-      "A route guarded only by verifyToken ignores both the :id path segment and the authenticated principal, and the controller deletes by pin id with no user_id scope. Any authenticated account can delete another account's pinned dashboard. Reproduced with a five-test vitest + supertest proof against a real MySQL instance."
+      "A route guarded only by verifyToken ignores both the :id path segment and the authenticated principal, and the controller deletes by pin id with no user_id scope, so any signed-in user could delete another user's pinned dashboard. The adjacent /team/:id/members response also let a team owner read other members' pin identifiers and learn whether a project existed outside their team. Reproduced with a five-test vitest + supertest proof against a real MySQL instance. Reported in parallel by two researchers; the vendor merged the reports into this single advisory, which credits both. Patched in v6.0.0 by scoping the delete to user_id."
   }
 ];
