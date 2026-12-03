@@ -39,6 +39,19 @@ defend real systems — and learn from the results.
 - Blue-team ranges to detect and respond
 - A community to learn alongside
 
+## 🔎 Security Research
+
+Beyond teaching, we do original research: we read open-source code, reproduce
+vulnerabilities locally, and report them to maintainers under **coordinated
+disclosure**. Findings and live advisory status are published on the
+[research page](research.html) (or `research.html` in this repo), credited to
+**JMak-Security**.
+
+- `research.html` — the public research page (renders from `advisories.js`).
+- `advisories.js` — the single source of truth for that page. **Only flip
+  `published` to `true` after the vendor publishes the advisory**; until then
+  entries stay under embargo (project + CWE + severity only, no route/sink).
+
 ## 🚧 Status: Coming Soon
 
 RedInc. Security is **actively being built**. This is a placeholder while the

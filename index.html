@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RedInc. Security — Coming Soon</title>
+  <meta name="description" content="Mr. Red Inc. Security — a hands-on cybersecurity community helping newcomers experiment with offensive and defensive security inside specialized labs. Coming soon." />
+  <style>
+    :root {
+      --red: #e11d2e;
+      --red-dim: #7a0d18;
+      --bg: #0b0d10;
+      --panel: #14181d;
+      --text: #e8eaf0;
+      --muted: #9aa3b2;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      background:
+        radial-gradient(900px 500px at 50% -10%, rgba(225,29,46,0.18), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    .card {
+      max-width: 720px;
+      width: 100%;
+      background: linear-gradient(180deg, var(--panel), #0f1216);
+      border: 1px solid rgba(225,29,46,0.35);
+      border-radius: 18px;
+      padding: 3rem 2.5rem;
+      text-align: center;
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.02), 0 30px 80px rgba(0,0,0,0.55);
+    }
+    .badge {
+      display: inline-block;
+      font-size: .75rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--red);
+      border: 1px solid var(--red-dim);
+      border-radius: 999px;
+      padding: .35rem .9rem;
+      margin-bottom: 1.6rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      margin: 0 0 .4rem;
+      letter-spacing: -.02em;
+    }
+    h1 .dot { color: var(--red); }
+    .sub { color: var(--muted); font-size: 1.05rem; margin: 0 0 2rem; }
+    .sign {
+      display: inline-block;
+      margin: 0 0 2rem;
+      padding: 1.4rem 2.4rem;
+      border: 2px dashed var(--red);
+      border-radius: 12px;
+      background: rgba(225,29,46,0.06);
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+    .sign strong {
+      display: block;
+      font-size: 1.5rem;
+      letter-spacing: .05em;
+      color: var(--red);
+    }
+    .sign span { color: var(--muted); font-size: .9rem; }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(225,29,46,0.0); }
+      50%      { box-shadow: 0 0 30px 0 rgba(225,29,46,0.35); }
+    }
+    .cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 0 0 2rem;
+      text-align: left;
+    }
+    .col {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+    }
+    .col h3 { margin: 0 0 .35rem; font-size: .95rem; }
+    .col.off h3 { color: #ff6b6b; }
+    .col.def h3 { color: #4dabf7; }
+    .col p { margin: 0; color: var(--muted); font-size: .88rem; }
+    .desc { color: var(--muted); font-size: .95rem; margin: 0 0 1.6rem; }
+    .cta {
+      display: inline-block;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--red);
+      background: rgba(225,29,46,0.1);
+      border-radius: 10px;
+      padding: .7rem 1.3rem;
+      font-size: .95rem;
+      transition: background .15s ease, transform .15s ease;
+    }
+    .cta:hover { background: rgba(225,29,46,0.22); transform: translateY(-1px); }
+    footer { margin-top: 2.2rem; color: #5f6775; font-size: .8rem; }
+    @media (max-width: 520px) { .cols { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">In&nbsp;Progress</span>
+    <h1>RedInc<span class="dot">.</span> Security</h1>
+    <p class="sub">Mr. Red Inc. Security &mdash; a hands-on cybersecurity community for newcomers.</p>
+
+    <div class="sign" role="img" aria-label="Coming soon">
+      <strong>🚧 COMING SOON 🚧</strong>
+      <span>The specialized labs are being built.</span>
+    </div>
+
+    <div class="cols">
+      <div class="col off">
+        <h3>🗡️ Offensive Security</h3>
+        <p>Ethical hacking, pentesting, exploitation and CTFs &mdash; learn by breaking in.</p>
+      </div>
+      <div class="col def">
+        <h3>🛡️ Defensive Security</h3>
+        <p>Hardening, detection, monitoring and incident response &mdash; learn to defend.</p>
+      </div>
+    </div>
+
+    <p class="desc">
+      Inside our <strong>specialized labs</strong>, newcomers get a safe place to
+      practically experiment with both attacking and defending real systems.
+    </p>
+
+    <a class="cta" href="research.html">&#128269; Our Security Research &rarr;</a>
+
+    <footer>🔴 RedInc. Security &mdash; for the next generation of hackers (the good kind).</footer>
+  </main>
+</body>
+</html>
